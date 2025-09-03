@@ -1,0 +1,89 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-color: hsl(292, 16%, 49%);
+}
+.container {
+  background-image: url(./assets/background-pattern-desktop.svg);
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+}
+.sub-container {
+  background-color: white;
+  height: 95vh;
+  margin-top: 100px;
+  width: 450px;
+  border-radius: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.faq {
+  display: flex;
+  gap: 10px;
+  padding-top: 50px;
+  color: hsl(292, 42%, 14%);
+}
+.accordion {
+  background-color: white;
+  color: hsl(292, 42%, 14%);
+  cursor: pointer;
+  font-weight: bolder;
+  font-size: 16x;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  transition: 0.5s;
+}
+
+.accordion a:active {
+  /* background-color: white; */
+}
+.accordion:after {
+  content: "\002B";
+  color: white;
+  font-weight: bolder;
+  float: right;
+  margin-left: 5px;
+  background-color: hsl(292, 16%, 49%);
+  width: 20px;
+  height: 20px;
+  border-radius: 50px;
+  text-align: center;
+}
+.active:after {
+  content: "\2212";
+  background-color: hsl(292, 42%, 14%);
+}
+
+.text {
+  color: hsl(292, 16%, 49%);
+  font-size: 14px;
+  display: none;
+}
+
+.text.active {
+  color: hsl(292, 16%, 49%);
+  font-size: 14px;
+  display: block;
+}
+
+hr {
+  margin-top: 10px;
+}
+
+@media screen and (max-width: 600px) {
+  .container {
+    background-image: url(./assets/background-pattern-mobile.svg);
+  }
+  .sub-container {
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 90vh;
+  }
+}
