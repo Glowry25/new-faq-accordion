@@ -14,7 +14,7 @@ body {
 }
 .sub-container {
   background-color: white;
-  height: 95vh;
+  height: 70vh;
   margin-top: 100px;
   width: 450px;
   border-radius: 10px;
@@ -41,9 +41,6 @@ body {
   transition: 0.5s;
 }
 
-.accordion a:active {
-  /* background-color: white; */
-}
 .accordion:after {
   content: "\002B";
   color: white;
@@ -84,6 +81,6 @@ hr {
   .sub-container {
     margin-left: 20px;
     margin-right: 20px;
-    height: 90vh;
+    height: 70vh;
   }
 }
